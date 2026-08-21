@@ -58,16 +58,21 @@ A vehicle-insurance management application with a **Next.js frontend** and **Fas
 
 ---
 
-### 🧩 ProsperoiQ Task
+### 📑 Proposal Documents
 
-A modern monorepo project exploring scalable frontend/backend application structure and reusable packages.
+A document management and generation project focused on creating structured proposal documents with reusable templates, dynamic content, and automated document generation.
 
-**Stack:** TypeScript · Next.js · pnpm · Turborepo
+**Key Features:**
+- 📄 Reusable proposal templates
+- 🧩 Dynamic fields and document content
+- 🖼️ Header, footer, and branding support
+- ✍️ Template-based document generation
+- 📥 PDF/document output
+- 🗂️ Structured document management
 
-🔗 **[View Repository](https://github.com/sathishramachandran/prosperoiq-task)**
+**Stack:** Next.js · React · FastAPI · Python · PostgreSQL · PDF Generation
 
----
-
+🔗 **[View Repository](https://github.com/sathishramachandran/proposal_Documents)**
 ### 🔐 SSO Micro Service
 
 A backend-focused microservice project for centralized authentication and service-to-service integration.
